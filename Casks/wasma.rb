@@ -1,4 +1,4 @@
-# Homebrew Cask for Wasma v0.6.1 (macOS Apple Silicon ARM64).
+# Homebrew Cask for Wasma v0.7.0 (macOS Apple Silicon ARM64).
 # Target tap repository: Kaddo-kdd/homebrew-tap
 # Install command once tap is created: brew install --cask kaddo-kdd/tap/wasma
 # Consumes the official prebuilt .pkg installer from GitHub Releases.
@@ -6,8 +6,8 @@
 cask "wasma" do
   arch arm: "arm64"
 
-  version "0.6.1"
-  sha256 "aafa0a0f8ed66255ebc146c353fc2209bdbc8518e9b1a5cb69122032b298b2d6"
+  version "0.7.0"
+  sha256 "caffa72212662a29be82b23b2baa31e674804c817eaf81dd20d7799803c80029"
 
   url "https://github.com/Kaddo-kdd/wasma/releases/download/v#{version}/Wasma-v#{version}-#{arch}.pkg"
   name "Wasma"
